@@ -1,5 +1,7 @@
 /init
 /vendor
 .env
+.cache
 ToDo.txt
 phpunit.xml
+.zip
