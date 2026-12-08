@@ -1,6 +1,6 @@
 # tg-vocab-quiz
 
-[![PHP Version](https://img.shields.io/badge/php-%3E%3D8.1-777BB4?logo=php&logoColor=white)](composer.json)
+[![PHP Version](https://img.shields.io/badge/php-%3E%3D8.2-777BB4?logo=php&logoColor=white)](composer.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Tests](https://github.com/Alexey96may/tg-vocab-quiz/actions/workflows/tests.yml/badge.svg)](https://github.com/Alexey96may/tg-vocab-quiz/actions/workflows/tests.yml)
 
