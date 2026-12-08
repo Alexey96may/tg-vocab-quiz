@@ -1,13 +1,20 @@
 # tg-vocab-quiz
 
-A lightweight, framework-free PHP Telegram bot for learning foreign vocabulary through chat quiz games. Users translate words, earn points, compete in chat leaderboards, and request hints, multiple-choice options, or dictionary definitions. Works in both private chats and group chats (as an administrator).
+![tg-vocab-quiz preview](docs/banner.jpeg)
 
-> **Current language pack:** Greek ↔ Russian.  
-> The core quiz loop, scoring, and webhook architecture are meant to be language-agnostic, while the bundled dictionary, word hints, and interface prompts currently target **Greek–Russian** — contributions decoupling language packs or adding new languages are welcome.
+A lightweight, framework-free PHP Telegram bot for learning foreign vocabulary through chat quiz games. Built without third-party Telegram libraries or heavy frameworks — webhook payloads and Bot API requests are handled directly in PHP, with Composer for PSR-4 autoloading and PHPUnit for testing.
+
+> **Current language pack:** Greek ↔ Russian (live examples: [@aGreekBot](https://t.me/aGreekBot) in private chat and [aGreek_translBot_intoRus](https://t.me/aGreek_translBot_intoRus) in group mode).  
+> Core quiz mechanics and webhook handling are being decoupled from hardcoded language strings so new language packs can be added cleanly.
+
+## Documentation & Planning
+
+- [ROADMAP.md](ROADMAP.md) — Upcoming versions, decoupling languages, file vs. database storage plans, and planned Telegram update/media features.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — Coding conventions, minimal-dependency principles, and PR workflow.
 
 ---
 
-## 🔗 Links & Live Demo
+## Links & Live Demo
 
 - **Bot in Telegram:** [@aGreekBot](https://t.me/aGreekBot) — private chat (Greek ↔ Russian).
 - **Group chat (Russian → Greek mode):** [aGreek_translBot_intoRus](https://t.me/aGreek_translBot_intoRus) — join and try the game in a group setting.
@@ -51,6 +58,6 @@ Built with **pure PHP** (no framework), using **Composer** only for PSR-4 autolo
 ### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/Alexey96may/tg-vocab-quiz.git](https://github.com/Alexey96may/tg-vocab-quiz.git)
+git clone https://github.com/Alexey96may/tg-vocab-quiz.git
 cd tg-vocab-quiz
 ```
