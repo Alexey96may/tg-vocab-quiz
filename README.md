@@ -1,13 +1,16 @@
-# aGREEKbot
+# tg-vocab-quiz
 
-A Telegram bot for learning Greek vocabulary through a quiz game. Users translate words between Greek and Russian, earn points, compete in chat leaderboards, and can request hints, multiple-choice options, or dictionary definitions. The bot works both in private chats and group chats (as an administrator).
+A lightweight, framework-free PHP Telegram bot for learning foreign vocabulary through chat quiz games. Users translate words, earn points, compete in chat leaderboards, and request hints, multiple-choice options, or dictionary definitions. Works in both private chats and group chats (as an administrator).
+
+> **Current language pack:** Greek ↔ Russian.  
+> The core quiz loop, scoring, and webhook architecture are meant to be language-agnostic, while the bundled dictionary, word hints, and interface prompts currently target **Greek–Russian** — contributions decoupling language packs or adding new languages are welcome.
 
 ---
 
-## 🔗 Links
+## 🔗 Links & Live Demo
 
-- **Bot in Telegram:** [@aGreekBot](https://t.me/aGreekBot) — private chat.
-- **Group chat (Russian → Greek mode):** [aGreek_translBot_intoRus](https://t.me/aGreek_translBot_intoRus) — you can join and try the game.
+- **Bot in Telegram:** [@aGreekBot](https://t.me/aGreekBot) — private chat (Greek ↔ Russian).
+- **Group chat (Russian → Greek mode):** [aGreek_translBot_intoRus](https://t.me/aGreek_translBot_intoRus) — join and try the game in a group setting.
 
 ---
 
@@ -17,8 +20,8 @@ Built with **pure PHP** (no framework), using **Composer** only for PSR-4 autolo
 
 ## Features
 
-- **Quiz game** — the bot asks a word in Greek (or Russian), the user replies with the translation.
-- **Two game modes** — `toRus` (Greek → Russian) and `toGreek` (Russian → Greek), switchable with `/game_change`.
+- **Quiz game** — the bot prompts a word and the user replies with the translation.
+- **Two game modes** — currently `toRus` (Greek → Russian) and `toGreek` (Russian → Greek), switchable with `/game_change`.
 - **Commands**
     - `/start_game` — start or restart the game with a new question.
     - `/game_hint` — get an etymology hint for the current word.
@@ -48,6 +51,6 @@ Built with **pure PHP** (no framework), using **Composer** only for PSR-4 autolo
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Alexey96may/aGREEKbot.git
-cd aGREEKbot
+git clone [https://github.com/Alexey96may/tg-vocab-quiz.git](https://github.com/Alexey96may/tg-vocab-quiz.git)
+cd tg-vocab-quiz
 ```
