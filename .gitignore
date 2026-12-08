@@ -5,3 +5,4 @@
 ToDo.txt
 phpunit.xml
 .zip
+.phpunit.result.cache

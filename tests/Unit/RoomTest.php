@@ -5,19 +5,22 @@ use App\Classes\Room;
 
 final class RoomTest extends TestCase
 {
-    public $room;
-    public function setUp(): void
+    public Room $room;
+
+    protected function setUp(): void
     {
-        $charArray = ['id'=>'-235252325332'];
-        $this->room = new Room($charArray);
+        $chatArray = ['id' => '-235252325332'];
+        $this->room = new Room($chatArray);
     }
 
-    public function testGetID()
+    public function testGetID(): void
     {
-        $this->assertEquals('235252325332', $this->room->getID());
+        $this->assertSame('-235252325332', $this->room->getID());
     }
-    public function testGetID2()
+
+    public function testGetIDForPrivateUser(): void
     {
-        $this->assertEquals('-235252325332', $this->room->getID());
+        $room = new Room(['id' => '235252325332']);
+        $this->assertSame('235252325332', $room->getID());
     }
 }
