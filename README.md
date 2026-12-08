@@ -65,3 +65,26 @@ Built with **pure PHP** (no framework), using **Composer** only for PSR-4 autolo
 git clone https://github.com/Alexey96may/tg-vocab-quiz.git
 cd tg-vocab-quiz
 ```
+
+### 2. Configure environment variables
+
+Copy .env_example to .env and fill in your credentials:
+
+```bash
+cp .env_example .env
+```
+
+Required variables:
+
+- TG_BOT_TOKEN — bot token from @BotFather.
+- TG_ADMIN_ID — your Telegram user ID (from @userinfobot) for forwarded suggestions and user-submitted questions (#).
+
+### 3. Install dependencies
+
+```bash
+composer install
+```
+
+### 4. Configure Telegram webhook
+
+- Serve the webhook handler over HTTPS and register your endpoint URL using the Telegram Bot API setWebhook method.
