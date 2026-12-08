@@ -45,7 +45,7 @@ Built with **pure PHP** (no framework), using **Composer** only for PSR-4 autolo
 
 ## Requirements
 
-- **PHP 8.0+** (tested on PHP 8.5) with extensions: `fileinfo`, `intl`, `json`, `mbstring`, `curl`.
+- PHP 8.1+ with extensions: `fileinfo`, `intl`, `json`, `mbstring`, `curl`.
 - **Composer** (for autoloading).
 - **Web server** with HTTPS (Nginx + PHP-FPM recommended). Telegram requires HTTPS for webhooks — a self-signed certificate is acceptable if uploaded to Telegram via `setWebhook`.
 - A **Telegram bot token** from [@BotFather](https://t.me/BotFather).
