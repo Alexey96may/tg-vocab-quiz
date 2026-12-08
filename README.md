@@ -1,5 +1,9 @@
 # tg-vocab-quiz
 
+[![PHP Version](https://img.shields.io/badge/php-%3E%3D8.1-777BB4?logo=php&logoColor=white)](composer.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Tests](https://github.com/Alexey96may/tg-vocab-quiz/actions/workflows/tests.yml/badge.svg)](https://github.com/Alexey96may/tg-vocab-quiz/actions/workflows/tests.yml)
+
 ![tg-vocab-quiz preview](docs/banner.jpeg)
 
 A lightweight, framework-free PHP Telegram bot for learning foreign vocabulary through chat quiz games. Built without third-party Telegram libraries or heavy frameworks — webhook payloads and Bot API requests are handled directly in PHP, with Composer for PSR-4 autoloading and PHPUnit for testing.
